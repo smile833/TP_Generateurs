@@ -1,0 +1,25 @@
+
+# Dataset volumineux (régénéré par generer_donnees())
+massive_transactions.csv
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
